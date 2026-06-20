@@ -1,0 +1,9 @@
+export { Header } from './Header';
+export { HeroSection } from './HeroSection';
+export { TrustSection } from './TrustSection';
+export { ServicesSection } from './ServicesSection';
+export { DestinationsSection } from './DestinationsSection';
+export { TestimonialsSection } from './TestimonialsSection';
+export { ProcessSection } from './ProcessSection';
+export { CTASection } from './CTASection';
+export { Footer } from './Footer';
